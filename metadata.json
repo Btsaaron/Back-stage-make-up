@@ -1,0 +1,6 @@
+{
+  "name": "Backstage Makeup Assistant · UEW",
+  "description": "University of Education, Winneba Performing Arts academic prototype for backstage makeup scheduling, skin-tone guidance, kit planning, and cosmetic safety checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
